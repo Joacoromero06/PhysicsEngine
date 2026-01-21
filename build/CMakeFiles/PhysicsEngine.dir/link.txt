@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/PhysicsEngine.dir/link.d CMakeFiles/PhysicsEngine.dir/main.cpp.o CMakeFiles/PhysicsEngine.dir/glad.c.o -o PhysicsEngine  /home/joaco/PhysicsEngine/Dependencies/GLFW/lib/libglfw3.a -lGL -lm -lX11 -lpthread -lXrandr -lXi -ldl
